@@ -799,19 +799,17 @@ export default function App() {
           <div className="container">
             <div className="section-header">
               <h2>About <span>Me</span></h2>
-              <p>Passionate developer jo scalable aur user-friendly digital products banane mein believe karta hai.</p>
+              <p> Passionate developer who believes in building scalable and user-friendly digital products.</p>
             </div>
 
             <div className="about-grid">
               <div className="about-text">
                 <h3>Turning Ideas Into Fast Code</h3>
                 <p>
-                  Mujhe modern JavaScript frameworks, REST APIs, aur clean UI/UX design par kaam karna pasand hai.
-                  Main React, Node.js, aur cloud technologies ke saath high-performance web apps build karta hoon.
+                 I enjoy working with modern JavaScript frameworks, REST APIs, and clean UI/UX design. I build high-performance web applications using React, Node.js, and cloud technologies.
                 </p>
                 <p>
-                  Chahe koi startup MVP ho ya complex full-stack dashboard, mera focus hamesha maintainable code
-                  aur smooth user experience par rehta hai.
+                 Whether it's a startup MVP or a complex full-stack dashboard, my focus is always on writing maintainable code and delivering a seamless user experience.
                 </p>
                 <a href="#contact" className="btn btn-primary" style={{ marginTop: '0.5rem' }}>
                   <i className="fa-solid fa-handshake" aria-hidden="true"></i>
