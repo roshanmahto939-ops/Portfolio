@@ -3,7 +3,7 @@ import React, { useState, useEffect } from 'react';
 const CONFIG = {
   devName: '[ROSHAN KUMAR]',
   role: 'Full-Stack Web Developer',
-  tagline: 'Clean code, modern architecture, aur fast web applications banata hoon jo real-world problems solve karein.',
+  tagline: 'Clean code, modern architecture, and fast web applications develop that solve real-world problems .',
   stats: [
     { label: 'Projects Completed', value: '5+', icon: 'fa-solid fa-code' },
     { label: 'Years Experience', value: '1+', icon: 'fa-solid fa-laptop-code' },
@@ -14,7 +14,7 @@ const CONFIG = {
     {
       id: 1,
       title: 'E-Commerce Dashboard',
-      description: 'Real-time sales analytics, inventory tracking, aur order management ke liye ek responsive admin panel.',
+      description: 'Real-time sales analytics, inventory tracking, and order management for responsive admin panel.',
       tech: ['React', 'Node.js', 'MongoDB'],
       icon: 'fa-solid fa-chart-pie',
       liveUrl: 'https://example.com',
@@ -23,7 +23,7 @@ const CONFIG = {
     {
       id: 2,
       title: 'DevConnect Social App',
-      description: 'Developers ke liye real-time chat, code snippet sharing, aur collaboration platform.',
+      description: 'Developers for real-time chat, code snippet sharing, and collaboration platform.',
       tech: ['Next.js', 'Firebase', 'Tailwind'],
       icon: 'fa-solid fa-comments',
       liveUrl: 'https://example.com',
@@ -32,7 +32,7 @@ const CONFIG = {
     {
       id: 3,
       title: 'AI Task Manager',
-      description: 'Smart priority sorting, deadline reminders, aur dark mode support ke saath productivity web app.',
+      description: 'Smart priority sorting, deadline reminders, and dark mode support with productivity web app.',
       tech: ['React', 'Express', 'PostgreSQL'],
       icon: 'fa-solid fa-list-check',
       liveUrl: 'https://example.com',
@@ -750,7 +750,7 @@ export default function App() {
           <div className="container">
             <div className="section-header">
               <h2>Featured <span>Projects</span></h2>
-              <p>Mere kuch latest web applications aur open-source projects.</p>
+              <p>My latest web applications aur open-source projects.</p>
             </div>
 
             <div className="projects-grid">
